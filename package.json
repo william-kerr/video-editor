@@ -15,7 +15,7 @@
     "postinstall": "node scripts/copy-ffmpeg.mjs"
   },
   "dependencies": {
-    "@ffmpeg/core": "0.12.10",
+    "@ffmpeg/core": "0.13.0",
     "@ffmpeg/ffmpeg": "^0.12.15",
     "fft.js": "^4.0.4",
     "mediabunny": "^1.66.5",
